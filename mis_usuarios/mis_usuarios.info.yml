@@ -1,0 +1,5 @@
+name: 'Mis Usuarios'
+type: module
+description: 'Muestra listado paginado de usuarios con búsqueda AJAX'
+core_version_requirement: ^9 || ^10
+package: 'Custom'

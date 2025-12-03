@@ -1,0 +1,4 @@
+services:
+  mis_usuarios.api_usuario:
+    class: Drupal\mis_usuarios\Service\ApiUsuarioService
+    arguments: []

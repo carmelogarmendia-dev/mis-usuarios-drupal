@@ -1,0 +1,8 @@
+usuarios-ajax:
+  version: 1.x
+  js:
+    js/usuarios-ajax.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupal.ajax

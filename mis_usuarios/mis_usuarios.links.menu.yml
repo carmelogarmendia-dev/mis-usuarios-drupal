@@ -1,0 +1,6 @@
+mis_usuarios.lista:
+  title: 'Listado de Usuarios'
+  route_name: mis_usuarios.lista
+  description: 'Muestra listado paginado de usuarios con búsqueda AJAX'
+  parent: system.admin
+  weight: 100

@@ -1,0 +1,14 @@
+mis_usuarios.lista:
+  path: '/usuarios'
+  defaults:
+    _title: 'Listado de Usuarios'
+    _controller: '\Drupal\mis_usuarios\Controller\UsuariosController::lista'
+  requirements:
+    _permission: 'access content'
+
+mis_usuarios.api:
+  path: '/mis_usuarios_api'
+  defaults:
+    _controller: '\Drupal\mis_usuarios\Controller\UsuariosController::apiUsuarios'
+  requirements:
+    _permission: 'access content'
